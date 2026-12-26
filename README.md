@@ -1,3 +1,6 @@
+> **历史版本 · Legacy repository**
+> 本仓库保留早期 TiPlot 代码及原作者说明。查看新增的 CSV 清洗、异常筛查与可选模型解读，请访问 [TiPlot AI](https://github.com/x525269469-alt/tiplot-ai) · [模拟飞行复盘报告](https://github.com/x525269469-alt/tiplot-ai/blob/main/examples/demo-report.md)。
+
 
 ![https://tilak.io/](docs/tilak.svg)
 
